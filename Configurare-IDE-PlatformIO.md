@@ -10,7 +10,7 @@
 ***
 ### Per importare le librerie di Python per far funzionare  il progetto:
 
-Apri un nuovo terminale --> `PlatformIO: New Terminal` --> Esegui `pip install pip install css_html_js_minify`
+Apri un nuovo terminale --> `PlatformIO: New Terminal` --> Esegui `pip install css_html_js_minify`
 
 ![open terminal](https://github.com/user-attachments/assets/1820d5b5-527e-4919-a7ef-a6dcb9b320fb)
 ***
